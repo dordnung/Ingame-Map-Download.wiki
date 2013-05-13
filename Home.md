@@ -8,11 +8,11 @@
 #### With this plugin you can download maps directly ingame from the huge database of gamebanana.  
 
 #### **Supported Games and Pictures:** 
-* [**Counter-Strike:Source**](CSS-Pictures)  
-* [**Counter-Strike:Global Offensive**](CSGO-Pictures)  
-* [**Team Fortress 2**](TF2-Pictures)  
-* [**Day of Defeat:Source**](DODS-Pictures)  
-* [**Half-Life 2:Deathmatch**](HL2DM-Pictures)   
+* [**Counter-Strike:Source**](wiki/CSS-Pictures)  
+* [**Counter-Strike:Global Offensive**](wiki/CSGO-Pictures)  
+* [**Team Fortress 2**](wiki/TF2-Pictures)  
+* [**Day of Defeat:Source**](wiki/DODS-Pictures)  
+* [**Half-Life 2:Deathmatch**](wiki/HL2DM-Pictures)   
     
 
 ## Features

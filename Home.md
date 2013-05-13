@@ -39,7 +39,7 @@
 
 1. *(Optional)* Download GoD-Tony's [**Automatic Plugin Updater**](http://forums.alliedmods.net/showthread.php?t=169095) if you want to update Map Download automatically.  
 
-1. *(Optional)* If you want your own maplist, download the [**Maplister Binarys**](https://bitbucket.org/Popoklopsi/ingame-map-download/downloads/maplister_binarys.zip) and create a maplist.
+1. *(Optional)* If you want your own maplist, download the [**Maplister Binarys**](https://forums.alliedmods.net/attachment.php?attachmentid=119825) and create a maplist.
     * You also can run the programm with the game number as parameter, to start collecting instantly.   
     * When finished, copy the created `gamebanana.sq3` to the `sourcemod/data/sqlite/` folder  
     * If you enabled `mapdownload_update_database`, you don't have to care about creating the database by yourself.

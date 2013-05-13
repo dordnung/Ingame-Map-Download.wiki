@@ -1,0 +1,1 @@
+Welcome to the Ingame-Map-Download wiki!

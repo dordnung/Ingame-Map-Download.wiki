@@ -29,7 +29,6 @@
 * Black and Whitelist for categories and maps.  
 * Mapsearch with a specific searchmask.  
 * Intern downloadlist for custom map files.  
-* GunGame and Zombie categories for CS:S.  
 
 ## Installation
 ***

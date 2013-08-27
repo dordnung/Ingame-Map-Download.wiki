@@ -66,4 +66,8 @@
   
 * **Database disk image is malformed**
     1. This error can appear after server start when the database got updated.
-    1. Just restart your server again and it should work again.
+    1. Just restart your server again and it should work again.  
+
+* **After downloading the file, it will not be extracted**
+    1. This error can appear because 7z isn't uploaded as a binary file.
+    1. Change the FTP transfer type from automatic to binary.

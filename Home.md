@@ -1,4 +1,4 @@
-![Ingame Map Download](http://couch-fighter.de/popoklopsi/test/statsmapdl.php)  
+![Ingame Map Download](http://popoklopsi.de/mapdl/stats/)  
 
 
 

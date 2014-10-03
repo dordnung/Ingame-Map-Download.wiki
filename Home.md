@@ -12,8 +12,9 @@
 * [**Counter-Strike:Global Offensive**](wiki/CSGO-Pictures)  
 * [**Team Fortress 2**](wiki/TF2-Pictures)  
 * [**Day of Defeat:Source**](wiki/DODS-Pictures)  
-* [**Half-Life 2:Deathmatch**](wiki/HL2DM-Pictures)   
-* [**Pictures of new Version**](wiki/NEW-Pictures)  
+* [**Half-Life 2:Deathmatch**](wiki/HL2DM-Pictures)  
+    
+####  [**Pictures of new Version**](wiki/NEW-Pictures)  
     
 
 ## Features

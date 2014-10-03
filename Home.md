@@ -14,7 +14,7 @@
 * [**Day of Defeat:Source**](wiki/DODS-Pictures)  
 * [**Half-Life 2:Deathmatch**](wiki/HL2DM-Pictures)  
     
-####  [**Pictures of new Version**](wiki/NEW-Pictures)  
+####  [**Pictures of new version**](wiki/NEW-Pictures)  
     
 
 ## Features

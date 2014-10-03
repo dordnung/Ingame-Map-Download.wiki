@@ -13,6 +13,7 @@
 * [**Team Fortress 2**](wiki/TF2-Pictures)  
 * [**Day of Defeat:Source**](wiki/DODS-Pictures)  
 * [**Half-Life 2:Deathmatch**](wiki/HL2DM-Pictures)   
+* [**Pictures of new Version**](wiki/NEW-Pictures)  
     
 
 ## Features
@@ -21,10 +22,14 @@
 * Automatic downloading and updating of the database.  
     * Will be updated every 12 hours and downloaded at server start.  
 * Automatic plugin updater.  
+* Information about a map: Views, Downloads, Votes, Rating, Creation Date, last Modification Date.   
+* Sort maps by information   
+* Show the best downloaded, voted, ... maps.
 * Pictures and information about a map in MOTD window.  
 * Upload to your fastdownload server.  
 * Queue with up to 20 downloads.  
 * Custom URL's with maps.  
+* Download a map directly from an URL.   
 * Ingame FTP Login  
 * Black and Whitelist for categories and maps.  
 * Mapsearch with a specific searchmask.  
@@ -66,7 +71,8 @@
   
 * **Database disk image is malformed**
     1. This error can appear after server start when the database got updated.
-    1. Just restart your server again and it should work again.  
+    1. Just restart your server again and it should work again. 
+        * Or update the number of reconnects in your config
 
 * **After downloading the file, it will not be extracted**
     1. This error can appear because 7z isn't uploaded as a binary file.

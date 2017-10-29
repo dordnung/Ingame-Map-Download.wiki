@@ -40,7 +40,8 @@
 ***
   
 1. You need the [**System2 Extension**](https://forums.alliedmods.net/showthread.php?t=146019)
-    * Be sure to give `sourcemod/data/system2/7z` and `sourcemod/data/system2/7z.exe` execute rights
+    * Be sure to give `sourcemod/data/system2/linux/i386/7z` (32-Bit linux server) or `sourcemod/data/system2/linux/amd64/7z` (64-Bit linux server)
+or `sourcemod/data/system2/win/7z.exe` execution rights (Linux: 744), so file compression will work
 
 1. *(Optional)* Download GoD-Tony's [**Automatic Plugin Updater**](http://forums.alliedmods.net/showthread.php?t=169095) if you want to update Map Download automatically.  
 

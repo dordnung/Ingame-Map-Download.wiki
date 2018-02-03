@@ -16,4 +16,4 @@
     
 ####  --> [**Pictures of new version**](wiki/NEW-Pictures)  
     
-## **Visit the [AlliedModders Page](https://forums.alliedmods.net/showthread.php?p=1751838) for more details**
+## **Visit the [AlliedModders Plugin Page](https://forums.alliedmods.net/showthread.php?p=1751838) for more details**
